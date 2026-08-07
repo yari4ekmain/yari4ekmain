@@ -141,7 +141,6 @@ I learn mostly through **building real projects**.
 
 * 🇷🇺 Based in Europe
 * 🐍 Python is my main language
-* 🎹 Playing piano
 * 🤖 Interested in AI
 * 🔬 Like experimenting with unfamiliar technologies
 * 💻 Prefer building applications over just solving tutorials
