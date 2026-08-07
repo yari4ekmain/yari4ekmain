@@ -1,165 +1,267 @@
 # Ярик / Yari4ek
 
-### Python Developer • AI Enthusiast • Software Builder
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=888888&center=true&vCenter=true&width=700&lines=Python+Developer;AI+%2F+ML+%2F+Computer+Vision;Application+%26+Backend+Development;Building+things+and+figuring+out+how+they+work">
+</p>
 
-> I like turning ideas into working software.
-
-I'm a Python-focused developer interested in **AI, application development and backend engineering**.
-
-I enjoy building things from scratch, experimenting with new technologies and figuring out how everything works under the hood.
-
----
-
-## 🚀 What I'm working with
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=sqlite\&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-
-**Frameworks & Tools**
-
-![Flet](https://img.shields.io/badge/Flet-5C2D91?style=flat-square)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-
-**AI / ML**
-
-![Whisper](https://img.shields.io/badge/Whisper-AI-black?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)
+<p align="center">
+  <a href="https://github.com/yari4ekmain">
+    <img src="https://img.shields.io/github/followers/yari4ekmain?style=flat-square&label=followers">
+  </a>
+  <a href="https://github.com/yari4ekmain?tab=repositories">
+    <img src="https://img.shields.io/github/stars/yari4ekmain?style=flat-square&label=stars">
+  </a>
+</p>
 
 ---
 
-## 🔭 Featured Projects
+## About
 
-### 🎵 SYNCORA
+I'm a Python developer mostly interested in **AI, application development and backend**.
 
-A personal media player built around automation and AI.
+I started with small projects and gradually moved towards things that combine several technologies at once — desktop applications, APIs, databases, audio/video processing, computer vision and local AI models.
+
+I like experimenting with technologies I haven't worked with before and usually learn by building something rather than following a tutorial from start to finish.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,sql" />
+</p>
+
+### Frameworks & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask,sqlite,git,opencv" />
+</p>
+
+`Flet` · `FFmpeg` · `PyWebView` · `Pandas` · `NumPy`
+
+### AI / ML
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,huggingface" />
+</p>
+
+`Whisper` · local LLMs · speech recognition · computer vision · GPU inference
+
+### Hardware
+
+`Arduino` · `OLED` · `RFID` · `ENS160` · `AHT21` · serial communication
+
+---
+
+# Projects
+
+## 🎵 SYNCORA
+
+**Desktop media player with automated lyrics and metadata processing.**
+
+One of my largest personal projects. What started as a media player grew into a system for working with music, lyrics and media.
+
+### Features
 
 * Audio & video playback
-* YouTube integration
-* Automatic metadata and cover search
-* Lyrics search and synchronization
-* Whisper-based speech recognition
-* RU / EN lyrics synchronization
+* YouTube downloading
+* Automatic metadata search
+* Cover search
+* Lyrics search
+* Automatic lyrics synchronization
+* Whisper speech recognition
+* Russian / English recognition
 * Manual lyrics editor
-* Playlists and export
-* FLAC / M4A / WAV / LRC / JSON support
+* Playlists
+* Playlist import / export
+* WAV / FLAC / M4A / LRC / JSON
+* AI model selection
+* Millisecond-level lyric timing
 
-**Stack:** Python · Flet · Whisper · OpenCV · SQLite · APIs
-
----
-
-### 🛒 SHM0T0CHKA
-
-A Django-based e-commerce project.
-
-Working with:
-
-* product catalog
-* categories
-* shopping cart
-* user-related data
-* templates
-* database models
-* frontend integration
-
-**Stack:** Python · Django · SQLite · HTML · CSS
+**Python · Flet · Whisper · FFmpeg · SQLite · APIs**
 
 ---
 
-### 🤖 AI & Computer Vision Experiments
+## 🛍️ SHM0T0CHKA
 
-I regularly experiment with:
+**Django e-commerce project.**
 
-* speech recognition
-* local AI models
-* computer vision
+A web application built while exploring Django and the structure of a real online store.
+
+### Working with
+
+* Product catalog
+* Categories
+* Database models
+* Shopping cart
+* User data
+* Django templates
+* Frontend / backend integration
+* Async database operations
+
+**Python · Django · SQLite · HTML · CSS**
+
+---
+
+## 📅 Kalend Appdate
+
+A small standalone desktop calendar application.
+
+The project is currently available on GitHub as a Windows executable together with its configuration data.
+
+**Python · Desktop application · Windows**
+
+[View repository →](https://github.com/yari4ekmain/kalend_appdate)
+
+---
+
+## 🤖 AI / Computer Vision
+
+A collection of experiments around local AI and computer vision.
+
+I've worked with:
+
+* Whisper
+* Hugging Face models
 * OpenCV
 * MediaPipe
-* Hugging Face models
+* local LLMs
 * GPU inference
-* automation
+* real-time camera processing
+* audio processing
+* speech recognition
 
-I prefer understanding how the technology works rather than only using ready-made abstractions.
-
----
-
-### 🔧 Hardware
-
-Also interested in combining software with hardware.
-
-Worked with:
-
-* Arduino
-* RFID
-* OLED displays
-* environmental sensors
-* serial communication
-* embedded experiments
+Some of these projects are experiments rather than finished products.
 
 ---
 
-## 🧠 Currently Learning
+## 🔌 Hardware
 
-* AI / Machine Learning
-* Data Analysis
-* Backend development
-* Computer Vision
-* Algorithms & data structures
-* Cryptography
-* English
+Sometimes software isn't enough.
+
+I've also experimented with Arduino and different modules:
+
+| Hardware     | What I worked with     |
+| ------------ | ---------------------- |
+| Arduino Nano | General experiments    |
+| OLED 0.91"   | Display / UI           |
+| MFRC522      | RFID                   |
+| ENS160       | Air quality            |
+| AHT21        | Temperature / humidity |
+| SD modules   | Data storage           |
 
 ---
 
-## 🛠️ My approach
+# What I'm exploring
+
+<table>
+<tr>
+<td width="50%">
+
+### AI / ML
+
+Local models
+Machine Learning
+Speech recognition
+Computer Vision
+Data Analysis
+
+</td>
+<td width="50%">
+
+### Development
+
+Backend
+Databases
+Application architecture
+APIs
+Algorithms
+
+</td>
+</tr>
+<tr>
+<td>
+
+### Systems
+
+Cryptography
+GPU computing
+Media processing
+Automation
+
+</td>
+<td>
+
+### Hardware
+
+Arduino
+Sensors
+RFID
+Embedded experiments
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🧩 How I usually work
 
 ```text
-Idea
- ↓
-Prototype
- ↓
-Break everything
- ↓
-Figure out why
- ↓
-Fix it
- ↓
-Make it actually work
+idea
+  ↓
+prototype
+  ↓
+something breaks
+  ↓
+figure out why
+  ↓
+fix it
+  ↓
+make it better
 ```
 
-I learn mostly through **building real projects**.
+Most of my learning comes from this loop.
 
 ---
 
-## 📌 A little about me
+# 📊 GitHub
 
-* 🇷🇺 Based in Europe
-* 🐍 Python is my main language
-* 🤖 Interested in AI
-* 🔬 Like experimenting with unfamiliar technologies
-* 💻 Prefer building applications over just solving tutorials
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yari4ekmain&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yari4ekmain&layout=compact&hide_border=true&theme=transparent" />
+</p>
 
----
-
-## 📊 GitHub
-
-<a href="https://github.com/yari4ekmain">
-  <img src="https://github-readme-stats.vercel.app/api?username=yari4ekmain&show_icons=true&hide_border=true&theme=transparent" height="165">
-</a>
-<a href="https://github.com/yari4ekmain">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yari4ekmain&layout=compact&hide_border=true&theme=transparent" height="165">
-</a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yari4ekmain&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
-### 💬 Contact
+# 📈 Activity
 
-**GitHub:** [@yari4ekmain](https://github.com/yari4ekmain)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yari4ekmain&theme=github-compact&hide_border=true" width="95%"/>
+</p>
 
-> Always building something.
+---
+
+# 🐍 Contribution graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yari4ekmain/yari4ekmain/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/yari4ekmain">
+    <img src="https://img.shields.io/badge/GitHub-yari4ekmain-181717?style=for-the-badge&logo=github">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Python · AI · Applications · Experiments</sub>
+</p>
