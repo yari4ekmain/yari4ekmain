@@ -227,31 +227,31 @@ Most of my learning comes from this loop.
 
 ---
 
-# 📊 GitHub
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yari4ekmain&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yari4ekmain&layout=compact&hide_border=true&theme=transparent" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yari4ekmain&hide_border=true&theme=transparent" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=yari4ekmain&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
-# 📈 Activity
+<h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yari4ekmain&theme=github-compact&hide_border=true" width="95%"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yari4ekmain&bg_color=00000000&color=539BF5&line=539BF5&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
----
-
-# 🐍 Contribution graph
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yari4ekmain/yari4ekmain/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yari4ekmain/yari4ekmain/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yari4ekmain/yari4ekmain/output/github-snake.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/yari4ekmain/yari4ekmain/output/github-snake.svg" alt="Contribution Snake">
+  </picture>
 </p>
 
 ---
